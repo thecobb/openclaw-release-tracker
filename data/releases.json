@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T11:40:59.552Z",
+  "generatedAt": "2026-12-04T18:04:54.585Z",
   "source": {
     "owner": "openclaw",
     "repo": "openclaw",
@@ -9,15 +9,15 @@
   },
   "defaults": {
     "months": 3,
-    "since": "2026-09-02T05:55:13.000Z"
+    "since": "2026-09-03T20:44:28.000Z"
   },
-  "releaseCount": 306,
-  "stableCount": 157,
+  "releaseCount": 307,
+  "stableCount": 158,
   "latest": {
-    "tag": "v2026.12.1",
-    "version": "2026.12.1",
-    "publishedAt": "2026-12-02T05:55:13Z",
-    "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.1"
+    "tag": "v2026.12.2",
+    "version": "2026.12.2",
+    "publishedAt": "2026-12-03T20:44:28Z",
+    "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.2"
   },
   "keywords": {
     "jacobKeywords": [
@@ -82,6 +82,328 @@
     ]
   },
   "releases": [
+    {
+      "tag": "v2026.12.2",
+      "version": "2026.12.2",
+      "versionParts": {
+        "year": 2026,
+        "month": 12,
+        "patch": 2,
+        "suffix": ""
+      },
+      "name": "openclaw 2026.12.2",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.2",
+      "apiUrl": "https://api.github.com/repos/openclaw/openclaw/releases/468007708",
+      "publishedAt": "2026-12-03T20:44:28Z",
+      "createdAt": "2026-12-03T15:42:29Z",
+      "prerelease": false,
+      "draft": false,
+      "bodyExcerpt": "<!-- openclaw-release-publication:docs-v1 -- OpenClaw v2026.12.2 108 commits · 65 pull requests · 38 contributors Changes included in this release The release notes and changelog contain the same content, presented in two formats: - Release notes — formatted for people. - Changelog — plain Markdown for AI agents and tools. Thanks @alkor2000 @ArcueidMP @clemenshelm @ctbritt @daniel-lxs @deepujain @devinhuang2001 @DonnieFi @etzelm @freeqaz-openai @FtlC-ian @fuller-stack-dev @jalehman @jeffuli755 @",
+      "summary": {
+        "title": "openclaw 2026.12.2",
+        "headline": "Android APK: skipped — Android releases are independent of Gateway releases.",
+        "importance": "routine",
+        "score": 23,
+        "topItems": [
+          {
+            "section": "Release verification",
+            "text": "Android APK: skipped — Android releases are independent of Gateway releases.",
+            "score": 12,
+            "labels": [
+              "platform",
+              "relevant"
+            ],
+            "hits": {
+              "security": [],
+              "platform": [
+                "gateway/service"
+              ],
+              "relevant": [
+                "gateway"
+              ],
+              "quality": []
+            }
+          },
+          {
+            "section": "Release verification",
+            "text": "ClawHub registry update: independent publication; see the release publish run summary for its status.",
+            "score": 6,
+            "labels": [
+              "relevant",
+              "quality"
+            ],
+            "hits": {
+              "security": [],
+              "platform": [],
+              "relevant": [
+                "config/update"
+              ],
+              "quality": [
+                "diagnostics"
+              ]
+            }
+          },
+          {
+            "section": "Release verification",
+            "text": "npm Telegram beta E2E: not supplied",
+            "score": 5,
+            "labels": [
+              "relevant"
+            ],
+            "hits": {
+              "security": [],
+              "platform": [],
+              "relevant": [
+                "telegram"
+              ],
+              "quality": []
+            }
+          },
+          {
+            "section": "Changes included in this release",
+            "text": "Release notes — formatted for people.",
+            "score": 0,
+            "labels": [],
+            "hits": {
+              "security": [],
+              "platform": [],
+              "relevant": [],
+              "quality": []
+            }
+          },
+          {
+            "section": "Changes included in this release",
+            "text": "Changelog — plain Markdown for AI agents and tools.",
+            "score": 0,
+            "labels": [],
+            "hits": {
+              "security": [],
+              "platform": [],
+              "relevant": [],
+              "quality": []
+            }
+          }
+        ],
+        "reasons": [
+          "matches your setup: config/update, telegram, gateway",
+          "platform change signals: gateway/service",
+          "quality/reliability: diagnostics"
+        ],
+        "filterLabels": [],
+        "labelItemCounts": {
+          "security": 0,
+          "platform": 1,
+          "relevant": 3,
+          "quality": 1
+        },
+        "hitCounts": {
+          "security": 0,
+          "platform": 1,
+          "relevant": 3,
+          "quality": 1
+        }
+      },
+      "items": [
+        {
+          "section": "Changes included in this release",
+          "text": "Release notes — formatted for people.",
+          "score": 0,
+          "labels": [],
+          "hits": {
+            "security": [],
+            "platform": [],
+            "relevant": [],
+            "quality": []
+          }
+        },
+        {
+          "section": "Changes included in this release",
+          "text": "Changelog — plain Markdown for AI agents and tools.",
+          "score": 0,
+          "labels": [],
+          "hits": {
+            "security": [],
+            "platform": [],
+            "relevant": [],
+            "quality": []
+          }
+        },
+        {
+          "section": "Release verification",
+          "text": "npm package: https://www.npmjs.com/package/openclaw/v/2026.12.2",
+          "score": 0,
+          "labels": [],
+          "hits": {
+            "security": [],
+            "platform": [],
+            "relevant": [],
+            "quality": []
+          }
+        },
+        {
+          "section": "Release verification",
+          "text": "registry tarball: https://registry.npmjs.org/openclaw/-/openclaw-2026.12.2.tgz",
+          "score": 0,
+          "labels": [],
+          "hits": {
+            "security": [],
+            "platform": [],
+            "relevant": [],
+            "quality": []
+          }
+        },
+        {
+          "section": "Release verification",
+          "text": "integrity: sha512-+XmyPxA8GjIZvSwkkYpTdhmAtUjY0Ho1eTNcj5aAO9ZF37HTmLUGwaz3hmWY4pjaxVwNwkjtdUMHq/ztbjuajw==",
+          "score": 0,
+          "labels": [],
+          "hits": {
+            "security": [],
+            "platform": [],
+            "relevant": [],
+            "quality": []
+          }
+        },
+        {
+          "section": "Release verification",
+          "text": "release SHA: 8c9b2cb02e839b61a73c9ed0c605fb02f49f51c7",
+          "score": 0,
+          "labels": [],
+          "hits": {
+            "security": [],
+            "platform": [],
+            "relevant": [],
+            "quality": []
+          }
+        },
+        {
+          "section": "Release verification",
+          "text": "full release CI report: https://github.com/openclaw/releases/blob/main/evidence/2026.12.2/release-evidence.md",
+          "score": 0,
+          "labels": [],
+          "hits": {
+            "security": [],
+            "platform": [],
+            "relevant": [],
+            "quality": []
+          }
+        },
+        {
+          "section": "Release verification",
+          "text": "release publish: https://github.com/openclaw/openclaw/actions/runs/47182638996",
+          "score": 0,
+          "labels": [],
+          "hits": {
+            "security": [],
+            "platform": [],
+            "relevant": [],
+            "quality": []
+          }
+        },
+        {
+          "section": "Release verification",
+          "text": "npm preflight: https://github.com/openclaw/openclaw/actions/runs/47123791664",
+          "score": 0,
+          "labels": [],
+          "hits": {
+            "security": [],
+            "platform": [],
+            "relevant": [],
+            "quality": []
+          }
+        },
+        {
+          "section": "Release verification",
+          "text": "full release validation: https://github.com/openclaw/openclaw/actions/runs/47122595204",
+          "score": 0,
+          "labels": [],
+          "hits": {
+            "security": [],
+            "platform": [],
+            "relevant": [],
+            "quality": []
+          }
+        },
+        {
+          "section": "Release verification",
+          "text": "plugin npm publish: https://github.com/openclaw/openclaw/actions/runs/47184356352",
+          "score": 0,
+          "labels": [],
+          "hits": {
+            "security": [],
+            "platform": [],
+            "relevant": [],
+            "quality": []
+          }
+        },
+        {
+          "section": "Release verification",
+          "text": "ClawHub registry update: independent publication; see the release publish run summary for its status.",
+          "score": 6,
+          "labels": [
+            "relevant",
+            "quality"
+          ],
+          "hits": {
+            "security": [],
+            "platform": [],
+            "relevant": [
+              "config/update"
+            ],
+            "quality": [
+              "diagnostics"
+            ]
+          }
+        },
+        {
+          "section": "Release verification",
+          "text": "OpenClaw npm publish: https://github.com/openclaw/openclaw/actions/runs/47186401728",
+          "score": 0,
+          "labels": [],
+          "hits": {
+            "security": [],
+            "platform": [],
+            "relevant": [],
+            "quality": []
+          }
+        },
+        {
+          "section": "Release verification",
+          "text": "npm Telegram beta E2E: not supplied",
+          "score": 5,
+          "labels": [
+            "relevant"
+          ],
+          "hits": {
+            "security": [],
+            "platform": [],
+            "relevant": [
+              "telegram"
+            ],
+            "quality": []
+          }
+        },
+        {
+          "section": "Release verification",
+          "text": "Android APK: skipped — Android releases are independent of Gateway releases.",
+          "score": 12,
+          "labels": [
+            "platform",
+            "relevant"
+          ],
+          "hits": {
+            "security": [],
+            "platform": [
+              "gateway/service"
+            ],
+            "relevant": [
+              "gateway"
+            ],
+            "quality": []
+          }
+        }
+      ]
+    },
     {
       "tag": "v2026.12.1",
       "version": "2026.12.1",
