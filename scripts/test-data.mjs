@@ -3,7 +3,9 @@ import { checkData } from './check-data.mjs';
 
 const data = JSON.parse(await readFile('data/releases.json', 'utf8'));
 const { failures, notes } = checkData(data);
-for (const note of notes) console.log(`Note: ${note}`);
+// `::warning::` puts the note on the run page in GitHub Actions.
+const prefix = process.env.GITHUB_ACTIONS ? '::warning::' : 'Note: ';
+for (const note of notes) console.log(prefix + note);
 if (failures.length) {
   console.error(failures.join('\n'));
   process.exit(1);
